@@ -1,0 +1,3 @@
+uart.c:24:6:uart_callBack	16	static
+uart.c:40:6:command_parser_fsm	4	static
+uart.c:78:6:uart_communiation_fsm	8	static
